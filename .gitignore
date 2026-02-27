@@ -1,0 +1,34 @@
+# ===============================
+# Node Modules (Frontend + Backend)
+# ===============================
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ===============================
+# Environment Variables (VERY IMPORTANT)
+# ===============================
+.env
+client/.env
+server/.env
+
+# ===============================
+# Build / Production Files
+# ===============================
+dist/
+build/
+client/dist/
+client/build/
+
+# ===============================
+# Logs
+# ===============================
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
